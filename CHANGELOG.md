@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ## Unreleased
 
+### Changed
+
+- on collections' list page: list and search in all collections, not top collections only
+
 ## [11.0.1](https://github.com/dbmdz/cudami/releases/tag/11.0.1) - 2026-10-19
 
 ### Added
