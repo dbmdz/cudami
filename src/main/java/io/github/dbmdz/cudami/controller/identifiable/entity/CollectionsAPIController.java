@@ -196,7 +196,7 @@ public class CollectionsAPIController
             searchTerm,
             dataLanguage);
     PageResponse<Collection> pageResponse =
-        ((CudamiCollectionsClient) service).findTopCollections(btRequest);
+        ((CudamiCollectionsClient) service).findCollections(btRequest);
     return new BTResponse<>(pageResponse);
   }
 
